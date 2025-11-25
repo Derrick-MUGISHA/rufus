@@ -16,6 +16,8 @@ import shlex
 # pretty print for debug
 import pprint
 
+import utils.transport
+import utils.session
 # global variables, I'm no python expert so I'll just dump everything here
 languages = []
 unavailable = []
